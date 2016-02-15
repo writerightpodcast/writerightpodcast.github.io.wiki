@@ -14,4 +14,4 @@ Once there, click "Upload files" and continue on through the upload wizard. Add 
 
 ![](http://i.imgur.com/UMG91Zs.png)
 
-We'll go from here to the text editor of your choice, to make the post needed to update the XML file.
+We'll go from here to the text editor of your choice, to [make the post needed to update the XML file](https://github.com/writerightpodcast/writerightpodcast.github.io/wiki/Creating-the-post).
