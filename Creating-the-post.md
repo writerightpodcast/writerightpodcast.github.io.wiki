@@ -20,7 +20,7 @@ Add your title in the filename like so:
 
 In order for the site to properly generate the XML feed, you'll need to give specific tags to these posts. Below is an example of the channel trailer's post:
 
-![](http://i.imgur.com/vQif3pn.png)
+![](http://i.imgur.com/lLoFCAc.png)
 
 Here is a template for you to replace with your own metadata pertaining to the episode:
 
