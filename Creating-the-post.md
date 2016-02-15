@@ -33,7 +33,6 @@ Here is a template for you to replace with your own metadata pertaining to the e
     author: Your Name
     summary: Summary of the podcast to be included in the metadata for download.
     ---
-    Summary of the podcast to be included in the metadata for download.
 
 Some of these fields are self-explanatory, others not so. 
 
@@ -44,7 +43,5 @@ Some of these fields are self-explanatory, others not so.
 * __length__ - the length of the file in bytes. This can be found by right-clicking the file in your Finder and choosing "Get Info." Copy and paste the "Size" field without commas or other characters (only paste numbers)
 * __author__ - the name of the main producer of this episode 
 * __summary__ - the summary of this episode
-
-You'll see below the tags (sectioned off with the '---' delimiters) that the summary is repeated. This is so the summary will show up on the site when someone clicks on a blog post.
 
 Once you're done, scroll to the bottom and click "Commit new file." The episode has been posted!
