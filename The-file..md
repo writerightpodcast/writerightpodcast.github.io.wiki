@@ -1,0 +1,7 @@
+People like to listen to podcasts in their car, on the bus, while washing dishes, and of course a variety of other activities. What is common is that people are _mostly_ listening to podcasts _while doing something else_. When we produce and episode, we keep that in mind. 
+
+This guide isn't about editorializing your episodes, but there are some guidelines you should follow when preparing your file for syndication. 
+
+* __Mix to -18LUFS__ - typically you'll see meters in your audio editor measure in decibels, which are nice to see peaks, but are imperfect for getting a mix that has a nice sound. Learn about LUFS, a newly emerging protocol that measures loudness, rather than electrical signal. [Here's an excellent article on LUFS and why you should use them.](http://transom.org/2015/the-audio-producers-guide-to-loudness/) You'll notice the article states you should aim for -24LUFS, however this is the standard set for broadcast levels, and podcasting tends to do better at -18LUFS.
+* __Edit and export in mono__ - sometimes hearing is limited to one ear, sometimes stereo signals can really screw with a person's sense of place, other times stereo can make a mix pretty complicated. Make it easier for you and the listener.
+* __Export to 320kbps MP3__ - MP3's aren't the best quality in the world, however, they don't take up much space and at 320kbps they're pretty darn great, and for listeners who are mostly on mobile, that's awesome. Be nice, export to MP3.
