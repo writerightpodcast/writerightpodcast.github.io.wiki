@@ -9,3 +9,5 @@ Podcasts are best described as syndicated multimedia files. That's a broad defin
 * __The XML file__ - a catalog of metadata which point podcast apps to the host and tells the app what order the files should be in. This feed is automatically generated when a new post is made on the Write Right website.
 
 So, after you're done creating an episode of Write Right, you upload that file to the host (currently Archive.org for us), make a post on the website, and sit back and relax. Podcasting apps will automatically be notified of the changes to the XML file via a protocol called RSS. After the apps scan the changes, users of those apps will see the new episode available for download.
+
+Great, so that's a quick overview. [Let's jump in to specifics.](https://github.com/writerightpodcast/writerightpodcast.github.io/wiki/The-file.)
