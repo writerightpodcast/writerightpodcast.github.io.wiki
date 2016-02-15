@@ -10,4 +10,4 @@ Podcasts are best described as syndicated multimedia files. That's a broad defin
 
 So, after you're done creating an episode of Write Right, you upload that file to the host (currently Archive.org for us), make a post on the website, and sit back and relax. Podcasting apps will automatically be notified of the changes to the XML file via a protocol called RSS. After the apps scan the changes, users of those apps will see the new episode available for download.
 
-Great, so that's a quick overview. [Let's jump in to specifics.](https://github.com/writerightpodcast/writerightpodcast.github.io/wiki/The-file.)
+Great, so that's a quick overview. [Let's jump in to specifics.](https://github.com/writerightpodcast/writerightpodcast.github.io/wiki/The-file)
